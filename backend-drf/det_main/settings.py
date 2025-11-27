@@ -53,6 +53,8 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
+CORS_ALLOW_ALL_ORIGINS = True # Allow all origins to access the backend | for development purpose only
+
 ROOT_URLCONF = 'det_main.urls'
 
 TEMPLATES = [
