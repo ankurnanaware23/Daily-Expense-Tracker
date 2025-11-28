@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'rest_framework',
     'expense',
     'corsheaders', # Add corsheaders to installed apps and so that frontend can access backend | as frontend and backlend are on different ports
     # CORS = Cross-Origin Resource Sharing
